@@ -1,4 +1,5 @@
-Welcome to the clash-rules wiki!
+# 欢迎访问本项目的Wiki！
+
 # 🐱 openclash-rules
 自用的openclash规则格式转换仓库
 
